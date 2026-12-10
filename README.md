@@ -214,7 +214,7 @@ The screenshots will be stored in the `assets/` directory.
 
 ### Live Application
 
-**Streamlit Application:** [Road Damage Vision System]
+**Streamlit Application:** [Road Damage Vision System](https://road-damage-vision-system.streamlit.app/)
 
 *The public application link will be added after deployment.*
 
